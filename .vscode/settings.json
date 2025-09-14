@@ -1,0 +1,17 @@
+{
+  "sqltools.connections": [
+    {
+      "pgOptions": {
+        "ssl": {
+          "rejectUnauthorized": true
+        }
+      },
+      "ssh": "Disabled",
+      "previewLimit": 50,
+      "server": "localhost",
+      "driver": "PostgreSQL",
+      "name": "render.com",
+      "connectString": "postgresql://cse340:YTJAhIcPr83au6n11B32GSBT0x2ZrZnI@dpg-d2sbosbipnbc7388ls8g-a.oregon-postgres.render.com/cse340_zuod"
+    }
+  ]
+}
